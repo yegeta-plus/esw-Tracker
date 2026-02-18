@@ -1,0 +1,12 @@
+{
+  "name": "eSW Tracker Pro",
+  "short_name": "eSW Pro",
+  "description": "Professional logistics and task management for Ethiopia's Electronic Single Window system. Track MOT, INSA, and Customs applications with AI-powered insights.",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc",
+  "display": "standalone",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
